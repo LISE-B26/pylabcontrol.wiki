@@ -32,5 +32,3 @@ Welcome to the PythonLab wiki!
 8) Cobalt test chip
 
 9) Mass-produce coplanar waveguide chips
-
-10) Create
