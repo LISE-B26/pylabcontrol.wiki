@@ -15,9 +15,9 @@ Welcome to the PythonLab wiki!
 
 ## Lab To-Do
 
-1) Finish cleaning
+~~1) Finish cleaning~~
 
-2) Set-up green laser island with AOM and PBS
+~~2) Set-up green laser island with AOM and PBS~~
 
 3) Re-align room temperature set-up
 
@@ -29,6 +29,6 @@ Welcome to the PythonLab wiki!
 
 7) Dose Test resonators
 
-8) Cobalt test chip
+~~8) Cobalt test chip~~
 
 9) Mass-produce coplanar waveguide chips
