@@ -5,3 +5,4 @@
 - [ ] ordered dictionary / trees
 - [ ] add folders to probes for better organization?
 - [ ] add folders to scripts for better organization?
+- [ ] add range to parameters
