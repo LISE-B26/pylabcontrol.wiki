@@ -3,3 +3,5 @@
 - [ ] scripts automatically pick the instruments from the loaded instruments
 - [ ] hide and show stuff in trees
 - [ ] ordered dictionary / trees
+- [ ] add folders to probes for better organization?
+- [ ] add folders to scripts for better organization?
