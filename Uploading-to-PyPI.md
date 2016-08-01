@@ -1,0 +1,16 @@
+To upload a new version to the PyPI repository, use the following cmd commands.
+
+1. Download twine:
+    * pip install twice
+
+2. Build the distribution:
+    * python setup.py sdist bdist_wheel 
+
+3. Set the home directory ($HOME) to the root of the project, so that twine can find $HOME/.pypirc. On windows, instead set the equivalent USERPROFILE environment variable:
+    * USERPROFILE=\<filepath>
+    
+    Confirm that you have done this correctly using:
+    * echo %USERPROFILE%
+
+4. Upload the project with twine:
+    * twine upload dist/\<PylabControl or b26_toolkit whl>
