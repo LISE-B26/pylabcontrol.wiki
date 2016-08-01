@@ -1,7 +1,7 @@
 To upload a new version to the PyPI repository, use the following cmd commands.
 
 1. Download twine:
-    * pip install twice
+    * pip install twine
 
 2. Build the distribution:
     * python setup.py sdist bdist_wheel 
