@@ -13,4 +13,4 @@ To upload a new version to the PyPI repository, use the following cmd commands.
     * echo %USERPROFILE%
 
 4. Upload the project with twine:
-    * twine upload dist/\<PylabControl or b26_toolkit whl>
+    * twine upload dist/\<PylabControl or b26_toolkit whl> [-r pypitest]
