@@ -6,7 +6,7 @@ To upload a new version to the PyPI repository, use the following cmd commands.
 2. Build the distribution:
     * python setup.py sdist bdist_wheel 
 
-2.5 First time only: register package
+2.5 Register Package (first time only):
     * twine register dist/mypkg-0.1-py2.py3-none-any.whl
 
 3. Set the home directory ($HOME) to the root of the project, so that twine can find $HOME/.pypirc. On windows, instead set the equivalent USERPROFILE environment variable:
