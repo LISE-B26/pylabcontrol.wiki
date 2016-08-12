@@ -25,3 +25,4 @@ To upload a new version to the PyPI repository, use the following cmd commands.
 
 6. Install
     * pip install PyLabControl (or pip install -i https://testpypi.python.org/pypi PyLabControl for temporary pip)
+    * protip: make sure that you have the right Python version (Python 2.7) otherwise you might get an error "Could not find a version that satisfies the requirement PyLabControl ..."
