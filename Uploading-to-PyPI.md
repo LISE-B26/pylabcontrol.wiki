@@ -17,7 +17,7 @@ To upload a new version to the PyPI repository, use the following cmd commands.
     * echo %USERPROFILE%
 
 5. Upload the project with twine:
-    * twine upload dist/\<PylabControl or b26_toolkit whl> [-r pypitest] (e.g. twine upload dist/PylabControl-0.1.7-py2-none-any.whl -r pypitest)
+    * twine upload dist/\<PylabControl or b26_toolkit whl> \[-r pypitest] (e.g. twine upload dist/PylabControl-0.1.7-py2-none-any.whl -r pypitest)
          * protip: version number has to be unique every time you upload. This is set manually in setup.py
          * hint: use -r pypitest argument only if uploading to temporary pip otherwise "real" pip
          * hint: pypitest needs to be specified in the $HOME/.pypirc file
