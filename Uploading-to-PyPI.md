@@ -21,3 +21,7 @@ To upload a new version to the PyPI repository, use the following cmd commands.
          * protip: version number has to be unique every time you upload. This is set manually in setup.py
          * hint: use -r pypitest argument only if uploading to temporary pip otherwise "real" pip
          * hint: pypitest needs to be specified in the $HOME/.pypirc file
+
+
+6. Install
+    * pip install PyLabControl (or pip install -i https://testpypi.python.org/pypi PyLabControl for temporary pip)
