@@ -1,0 +1,1 @@
+It can be difficult to keep track of each and every dependency your code has (and what version of that dependency you are using!). As such, there is a tool that helps a lot: https://github.com/bndr/pipreqs
