@@ -1,0 +1,1 @@
+This link was helpful: http://lucasbardella.com/blog/2010/02/hosting-your-sphinx-docs-in-github
